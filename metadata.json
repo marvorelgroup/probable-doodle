@@ -1,0 +1,8 @@
+
+{
+  "name": "Marvorel Store",
+  "description": "Marvorel Store is a premium Nigerian gadget and electronics store offering high-quality smartphones, laptops, and accessories with nationwide delivery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
